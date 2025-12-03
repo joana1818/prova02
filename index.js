@@ -18,5 +18,5 @@ import teste from './routes/teste.js'
 app.use('/teste', teste)
 
 app.listen(porta, () => {
-  console.log(`Servidor rodando em http://localhost:${porta}`)
+  console.log(`Servidor rodando em http://localhost:${8080}`)
 })
